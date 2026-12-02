@@ -21,27 +21,28 @@ export type Database = {
           avg_variation: number
           client_name: string
           created_at: string
-          details: Json
+          details: NonNullable<Json>
           file_name: string
           id: string
           months: string[]
           threshold: number
-          top_classifications: Json
+          top_classifications: NonNullable<Json>
           total_classifications: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           above_limit_count?: number
           analysis_type?: string
           avg_variation?: number
           client_name?: string
           created_at?: string
-          details?: Json
+          details?: NonNullable<Json>
           file_name: string
           id?: string
           months?: string[]
           threshold: number
-          top_classifications?: Json
+          top_classifications?: NonNullable<Json>
           total_classifications?: number
           user_id: string
         }
@@ -51,12 +52,12 @@ export type Database = {
           avg_variation?: number
           client_name?: string
           created_at?: string
-          details?: Json
+          details?: NonNullable<Json>
           file_name?: string
           id?: string
           months?: string[]
           threshold?: number
-          top_classifications?: Json
+          top_classifications?: NonNullable<Json>
           total_classifications?: number
           user_id?: string
         }
@@ -70,6 +71,7 @@ export type Database = {
           must_change_password: boolean
           nome: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -92,6 +94,7 @@ export type Database = {
           role: Database["public"]["Enums"]["cc_app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["cc_app_role"]
